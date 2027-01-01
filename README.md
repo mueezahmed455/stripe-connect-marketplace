@@ -1,5 +1,7 @@
 # stripe-connect-marketplace
 
+[![CI](https://github.com/mueezahmed455/stripe-connect-marketplace/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/stripe-connect-marketplace/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core for Stripe Connect marketplace payment primitives, running directly on Node 24's native erasable TypeScript support.
 
 ## What's Implemented
